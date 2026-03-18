@@ -1,0 +1,1 @@
+I am a computer science student with knowledge of Python, data structures, SQL, and machine learning. I have built projects using Flask and MySQL and I am preparing for software developer roles.

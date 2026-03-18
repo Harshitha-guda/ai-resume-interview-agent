@@ -1,0 +1,31 @@
+Based on the provided resume, here are 10 technical interview questions across various topics:
+
+1. **Data Structures**
+Design a Python implementation for a hash table with an average time complexity of O(1) for insertions, deletions, and searches. Explain the key design considerations.
+
+2. **Python Programming**
+Suppose you have two lists of integers: `list1 = [1, 2, 3, 4, 5]` and `list2 = [4, 5, 6, 7, 8]`. Write a Python function to find the intersection of the two lists, i.e., the elements common to both lists.
+
+3. **Machine Learning**
+Assuming a simple binary classification problem where the features are represented as vectors of size 100, explain and implement the logistic regression algorithm using Python's scikit-learn library.
+
+4. **SQL**
+Consider a database with two tables: `orders` and `customers`. The `orders` table has columns `order_id`, `customer_id`, `order_date`, and `total`. The `customers` table has columns `customer_id`, `name`, and `email`. Write a SQL query that joins these two tables based on the `customer_id` and counts the number of orders for each customer.
+
+5. **Flask Development**
+Implement a basic Flask API end-point to handle GET requests. When called, the endpoint should return a JSON response with a key-value pair where the key is 'greeting' and the value is the current time.
+
+6. **Machine Learning**
+Suppose you're asked to predict house prices based on the number of bedrooms. Explain and implement a basic linear regression algorithm using Python and the `numpy` and `scipy` libraries.
+
+7. **SQL Performance**
+You have a table `products` with millions of rows, each containing a foreign key referencing another table `categories`. When joining these tables, notice a significant performance slowdown. Suggest and explain an optimized query plan to join these tables while minimizing the number of disk accesses.
+
+8. **Python Object-Oriented Programming**
+Create a `Vehicle` class in Python that has methods to `start_engine()` and `stop_engine()`. Implement a child class `Car` that inherits from `Vehicle` and overrides the `start_engine()` method to check if the parking brake is engaged.
+
+9. **Machine Learning Evaluation Metrics**
+Suppose you're comparing the performance of two binary classification models, Model A and Model B, on a dataset. Explain and implement the F1-score metric using Python and compare the performance of both models.
+
+10. **SQL Data Modeling**
+Consider designing a database to store information about books. The requirements are to store book titles, authors, publication dates, and book summaries. Explain and implement a basic SQL schema to store this data, including the choice of indexes and foreign keys.
